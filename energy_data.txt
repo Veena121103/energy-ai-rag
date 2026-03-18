@@ -1,0 +1,5 @@
+Renewable energy includes solar, wind, and hydro power.
+Energy efficiency reduces electricity consumption and cost.
+Smart grids use data and AI to optimize electricity distribution.
+Solar panels convert sunlight into electrical energy.
+Wind turbines generate power using wind energy.
