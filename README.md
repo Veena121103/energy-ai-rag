@@ -65,3 +65,7 @@ This system demonstrates how AI can be applied to energy systems for:
 
 ## 👩‍💻 Author
 Veena Himalaya Nelapudi
+
+
+
+
