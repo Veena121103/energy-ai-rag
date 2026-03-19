@@ -68,6 +68,6 @@ Veena Himalaya Nelapudi
 
 ## 📸 Demo Screenshot
 
-![Demo Screenshot](./screenshot.png)
+![Demo Screenshot](https://raw.githubusercontent.com/Veena121103/energy-ai-rag/main/screenshot.png)
 
 
